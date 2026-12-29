@@ -1,0 +1,20 @@
+{
+  "extends": "@react-native/typescript-config",
+  "compilerOptions": {
+    "module": "ESNext",
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "jsx": "react-native",
+    "baseUrl": "./",
+    "paths": {
+      "@/*": [
+        "/*/index",
+        "/*"
+      ],
+      "@app/*": [
+        "app/*/index",
+        "app/*"
+      ]
+    },
+  }
+}
